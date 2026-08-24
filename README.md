@@ -1,107 +1,64 @@
-# Cryptocurrency Market Trend Analyzer
+# Cryptocurrency Market Trend Analyser
 
-This project analyzes and visualizes cryptocurrency market data using Python, SQLite, Pandas, Matplotlib, Plotly, and Streamlit.
+A Python-based cryptocurrency market trend analysis project developed as a college project.
 
-## Project Features
+The project uses Python libraries and an interactive Streamlit dashboard to analyze cryptocurrency market data, store data using SQLite, and display useful visualizations for understanding market trends.
 
-- Fetches latest cryptocurrency prices and 24-hour volume from CoinGecko.
-- Stores market records in an SQLite database.
-- Supports Bitcoin, Ethereum, Dogecoin, Solana, Cardano, XRP, Litecoin, and Polkadot.
-- Provides sidebar filters for cryptocurrency and date range.
-- Displays summary cards, price trends, volume charts, average price comparison, and volume share.
-- Organizes analysis using Overview, Price Analysis, Volume Analysis, and Data Table tabs.
-- Highlights top performers such as highest price, highest volume, and biggest price increase.
-- Shows volatility indicators for selected cryptocurrencies.
-- Ranks selected coins by performance, volume, and volatility metrics.
-- Exports a professional HTML analysis report and performance ranking CSV.
-- Provides a dashboard button to fetch the latest market data.
-- Shows price change indicators by comparing the latest and previous stored prices.
-- Shows the latest data update timestamp.
-- Displays helpful no-data messages for empty filter results.
-- Includes a separate Admin Tools page for viewing totals, clearing all records, and deleting one selected comparison.
-- Shows coin-wise record counts, latest update preview, and full database export in Admin Tools.
-- Allows filtered data download as a CSV file.
+## Features
 
-## Project Structure
-
-```text
-crypto_analyzer/
-|-- analysis.py       # Console-based analysis and Matplotlib price chart
-|-- dashboard.py      # Streamlit dashboard application
-|-- database.py       # SQLite database connection and table setup
-|-- fetch_data.py     # CoinGecko API fetch and database insert logic
-|-- main.py           # Simple menu-driven project runner
-|-- requirements.txt  # Python package requirements
-|-- README.md         # Project documentation
-`-- crypto.db         # SQLite database file
-```
-
-## Installation
-
-Open a terminal in the project folder:
-
-```powershell
-cd D:\crypto_analyzer
-```
-
-Create and activate a virtual environment:
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\activate
-```
-
-Install the required packages:
-
-```powershell
-pip install -r requirements.txt
-```
-
-## How to Run
-
-Fetch latest cryptocurrency data:
-
-```powershell
-python fetch_data.py
-```
-
-Run console analysis:
-
-```powershell
-python analysis.py
-```
-
-Run the dashboard:
-
-```powershell
-streamlit run dashboard.py
-```
-
-Optional menu-based runner:
-
-```powershell
-python main.py
-```
-
-## Project Flow
-
-```text
-CoinGecko API -> fetch_data.py -> SQLite database -> Pandas analysis -> Streamlit dashboard
-```
+- Cryptocurrency market data analysis
+- Interactive dashboard using Streamlit
+- Data storage using SQLite
+- Data handling with pandas and NumPy
+- Data visualization using Matplotlib and Plotly
+- Trend analysis through charts and graphs
+- Modular Python files for dashboard, database, data fetching, and analysis
 
 ## Technologies Used
 
 - Python
-- SQLite
-- Pandas
+- SQLite3
+- pandas
 - NumPy
 - Matplotlib
 - Plotly
 - Streamlit
-- CoinGecko API
+- PyCharm
 
-## Future Enhancements
+## Project Structure
 
-- Add predictive analytics using machine learning.
-- Add real-time auto-refresh.
-- Add user preferences.
+```text
+Cryptocurrency-Market-Trend-Analyser/
+│
+├── analysis.py
+├── dashboard.py
+├── database.py
+├── fetch_data.py
+├── main.py
+├── crypto
+├── logo.png
+├── Gemini_Generated_Image_nc8s4inc8s4inc...
+├── requirements.txt
+├── .gitignore
+└── README.md
+
+How to Run
+1. Clone the repository:
+git clone https://github.com/Monika-M-19/Cryptocurrency-Market-Trend-Analyser.git
+2. Open the project folder:
+cd Cryptocurrency-Market-Trend-Analyser
+3. Install the required libraries:
+pip install -r requirements.txt
+4. Run the Streamlit dashboard:
+streamlit run dashboard.py
+Purpose
+This project was created to understand how cryptocurrency market data can be analyzed and visualized using Python. It helped me practice data analysis, database handling, and dashboard development.
+Future Improvements
+- Add live API-based cryptocurrency data updates
+- Improve dashboard design
+- Add more cryptocurrency comparison options
+- Include advanced trend prediction features
+- Add export options for reports and charts
+Author
+Monika M
+MCA Student
