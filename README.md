@@ -27,7 +27,7 @@ The project uses Python libraries and an interactive Streamlit dashboard to anal
 
 ## Project Structure
 
-text
+```text
 Cryptocurrency-Market-Trend-Analyser/
 │
 ├── analysis.py
@@ -41,20 +41,26 @@ Cryptocurrency-Market-Trend-Analyser/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
+```
 
 ## How to Run
 
 1. Clone the repository:
+```bash
 git clone https://github.com/Monika-M-19/Cryptocurrency-Market-Trend-Analyser.git
-
+```
 2. Open the project folder:
+```bash
 cd Cryptocurrency-Market-Trend-Analyser
-
+```
 3. Install the required libraries:
+```bash
 pip install -r requirements.txt
-
+```
 4. Run the Streamlit dashboard:
+```bash
 streamlit run dashboard.py
+```
 
 ## Purpose
 
@@ -68,5 +74,5 @@ This project was created to understand how cryptocurrency market data can be ana
 - Add export options for reports and charts
 
 ## Author
-Monika M
+Monika M -
 MCA Student
